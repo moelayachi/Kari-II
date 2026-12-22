@@ -1,0 +1,2 @@
+<?php
+// vehicules — index

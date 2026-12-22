@@ -1,0 +1,2 @@
+<?php
+// clients — delete

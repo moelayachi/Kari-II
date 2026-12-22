@@ -1,0 +1,2 @@
+<?php
+// entretiens — index
